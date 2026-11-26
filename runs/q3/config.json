@@ -1,0 +1,12 @@
+{
+  "roll": "m26ecc004",
+  "epochs": 20,
+  "batch_size": 128,
+  "widths": [
+    32,
+    128,
+    512
+  ],
+  "learning_rate": 0.001,
+  "noise_sigma": 0.2
+}

@@ -1,0 +1,15 @@
+{
+  "device": "cpu",
+  "batch_size": 128,
+  "optimizer": "Adam",
+  "learning_rate": 0.001,
+  "models": {
+    "memory": {
+      "parameters": 8401930,
+      "epochs": 120,
+      "updates_per_epoch": 352,
+      "best_epoch": null,
+      "best_val_accuracy": null
+    }
+  }
+}

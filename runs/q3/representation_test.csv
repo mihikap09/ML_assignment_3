@@ -1,0 +1,4 @@
+bottleneck,parameters,selected_by_validation_mse,clean_test_mse,linear_probe_test_accuracy
+32,464227,False,0.01151259256998698,0.3742
+128,857539,False,0.004878915405273437,0.4027
+512,2430787,True,0.002779981994628906,0.4881

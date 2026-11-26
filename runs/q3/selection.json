@@ -1,0 +1,7 @@
+{
+  "model": "clean_512",
+  "bottleneck": 512,
+  "parameters": 2430787,
+  "best_epoch": 20,
+  "best_val_mse": 0.002787034098307292
+}

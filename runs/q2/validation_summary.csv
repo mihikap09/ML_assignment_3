@@ -1,0 +1,7 @@
+condition,model,parameters,best_epoch,best_val_accuracy
+clean,mlp,789258,9,0.5276
+clean,cnn,785082,8,0.7622
+pixel,mlp,789258,13,0.5254
+pixel,cnn,785082,11,0.5046
+block,mlp,789258,9,0.531
+block,cnn,785082,10,0.6582

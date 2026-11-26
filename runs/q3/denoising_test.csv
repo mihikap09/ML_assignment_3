@@ -1,0 +1,5 @@
+input,test_accuracy,test_pixel_mse_to_clean
+clean,0.7522,0.0
+noisy,0.2905,0.03330401814778646
+clean_ae_on_noisy,0.6,0.006954141743977864
+denoiser_on_noisy,0.5608,0.005272529093424479
